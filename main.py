@@ -6,6 +6,8 @@ from networksecurity.entity.config_entity import DataIngestionConfig
 from networksecurity.entity.config_entity import TrainingPipelineConfig
 
 
+import utils.transport
+import utils.session
 if __name__=="__main__":
     try:
         trainingpipelineconfig=TrainingPipelineConfig()
